@@ -1,0 +1,6 @@
+com\example\templates\chat\BasicTemplateRunner.class
+com\example\templates\TemplateExamplesApplication.class
+com\example\templates\web\MovieController.class
+com\example\templates\custom\PercentTemplateRenderer.class
+com\example\templates\offline\PromptTemplateOfflineRunner.class
+com\example\templates\chat\DelimiterTemplateRunner.class
